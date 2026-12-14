@@ -314,6 +314,29 @@
         "One internal axis, two ordinary masters and compatible closed line/cubic paths. Native qualification of the one-run repair entry mode and source-residual policy remains pending."
       ],
       "bundled": false
+    },
+    {
+      "id": "thierryc/glyphs-mcp-ift-export",
+      "name": "glyphs-mcp-ift-export",
+      "displayName": "Glyphs Incremental Webfonts",
+      "description": "Export or inspect incremental WOFF2 webfonts with IFT patches, a full fallback and CSS from a Glyphs 4 setting or an existing TTF or OTF.",
+      "author": "Thierry Charbonnel (thierryc)",
+      "license": "Apache-2.0",
+      "classification": "community",
+      "source": {
+        "repository": "https://github.com/thierryc/GlyphsIFT",
+        "directory": "skills/glyphs-mcp-ift-export",
+        "revision": "b93740f29b61975131aec4de6509a086a5cec0bc",
+        "archiveSHA256": "0eb290d7870ba32d7118f251040336141344c064240027ddba24c175c0b99b26"
+      },
+      "compatibleClients": [
+        "codex"
+      ],
+      "requirements": [
+        "Local file and command access. Encoding requires W3C font2ift. Inspection requires Python 3, fontTools and Brotli.",
+        "Live export requires Glyphs 4 and Glyphs MCP v2 with font_export. For the optional native plug-in, open Companion Plugins in a supporting Glyphs MCP build."
+      ],
+      "bundled": false
     }
   ]
 }
